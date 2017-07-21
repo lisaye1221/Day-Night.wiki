@@ -89,13 +89,16 @@ _finishing a playable build_
 * Set up initial game screen: add player sprite, background, ground (40 min)
 * Set up the physics (40 min)
 * Add score(1 second = 1 point) (30 min)
-* Add player mechanics: jump button and shoot button(120 min)
+* Add player mechanics: *running across *jump button *shoot button(180 min)
 * Implement the scrolling ground(60 min)
-* Add one type of obstacles and set up the correction interaction. (100 min)
-* Add one friend and one enemy and set up the correct interaction with player. (150 min)
+* Add one friend and one enemy and set up the correct interaction with player. (180 min)
+   * Make npc walk across the screen towards the left automatically (40 min)
+   * Set up reaction when contacted and when shot (140 min)
+* Add one type of obstacles and set up the correction interaction. (130 min)
 * Add spawning of obstacles. (120 min)
 * Add spawning of friends and enemies. (120 min)
-* TOTAL ESTIMATED TIME = 13 HR (780 min)
+* Basic Animation(60 min): *player running
+* TOTAL ESTIMATED TIME = 16 HR (960 min)
 
 #### Week 3 //MVP ++ Main menu
 * [goals for the week]
@@ -103,6 +106,7 @@ _finishing a playable build_
 * Add the switching from day to night in regular time intervals. [12hr(720 min)]
 * Add in the random switching: timer [5hr(300 min)]
 * Add in the switching BETWEEN day and night [7hr(420 min)]
+* Add in Main Menu: Play Button, High Score Button ()
 * TOTAL ESTIMATED TIME: 24 HR (1440 min)
 
 #### Week 4 // [friends / enemies + karma. polish. Ship??]
