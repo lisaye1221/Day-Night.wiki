@@ -40,13 +40,15 @@ How it will become more difficult over time: as the game proceeds, the density o
 #### Scenes
 * Game Scene: *player, npcs, *obstacles, background, score, karma bar, etc. 
 * High Score Screen: contains your high scores. 
+* Game Over Scene
 * Option(pause) Screen: a start over button, music/sound effect on and off selection, return to main menu button. 
 * (After MPV) Main Menu: background, start button, view high score, (collection). 
 * (After after MPV) A collection screen where information about all of the npcs and obstacles (and items) are stored. 
-//loss
+
 
 #### Controls/Input
-Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom right), when tapped, player will perform the respective actions. //how it moves
+Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom right), when tapped, player will perform the respective actions. Player will be automatically running across the screen.
+How you will die: touch an enemy OR be pushed off the screen to the left by an obstacle.
 
 #### Classes/SKS
 * Classes
@@ -54,7 +56,7 @@ Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom righ
   * Player??
   * friend
   * enemy 
-// plus all scenes that have corresponding classes
+  * All scenes that have corresponding classes
 * SKS // scene files
   * Player
   * One for every species
@@ -72,33 +74,38 @@ A MVP would include these features:
 ** World will randomly change between day and night in a given amount of time. With this change comes the change between friends and enemies. 
 * Obstacles interaction will be implemented. 
 * Karma bar will be implemented.
-* enemies
+* enemies and friends
 
 
 #### Week 1
 _planing your game_
 * [goals for the week]
+* game design document
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game][Basically make the game without the switching]
-* Set up initial game screen: add player sprite, background
-* Set up the physics
-* Add player mechanics: jump button and shoot button
-* Add score(1 second = 1 point)
-* Implement the scrolling ground
-* Add one type of obstacles and set up the correction interaction.
-* Add one friend and one enemy and set up the correct interaction with player.
-* Add spawning of obstacles. //
-* Add spawning of friends and enemies. //
+* [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
+* Set up initial game screen: add player sprite, background, ground (40 min)
+* Set up the physics (40 min)
+* Add score(1 second = 1 point) (30 min)
+* Add player mechanics: jump button and shoot button(120 min)
+* Implement the scrolling ground(60 min)
+* Add one type of obstacles and set up the correction interaction. (100 min)
+* Add one friend and one enemy and set up the correct interaction with player. (150 min)
+* Add spawning of obstacles. (120 min)
+* Add spawning of friends and enemies. (120 min)
+* TOTAL ESTIMATED TIME = 13 HR (780 min)
 
 #### Week 3 //MVP ++ Main menu
 * [goals for the week]
-* Add the switching from day to night(in regular time interval)
-* Add in the random switching
-* Add in the switching BETWEEN day and night 
+* [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
+* Add the switching from day to night in regular time intervals. [12hr(720 min)]
+* Add in the random switching: timer [5hr(300 min)]
+* Add in the switching BETWEEN day and night [7hr(420 min)]
+* TOTAL ESTIMATED TIME: 24 HR (1440 min)
 
-#### Week 4 // friends / enemies + karma. polish. Ship??
+#### Week 4 // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
 * 
 
