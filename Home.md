@@ -38,14 +38,15 @@ How it will become more difficult over time: as the game proceeds, the density o
 ### Technical
 
 #### Scenes
-* Game Scene: player, npcs, obstacles, background, score, karma bar, etc. 
+* Game Scene: *player, npcs, *obstacles, background, score, karma bar, etc. 
 * High Score Screen: contains your high scores. 
 * Option(pause) Screen: a start over button, music/sound effect on and off selection, return to main menu button. 
 * (After MPV) Main Menu: background, start button, view high score, (collection). 
 * (After after MPV) A collection screen where information about all of the npcs and obstacles (and items) are stored. 
+//loss
 
 #### Controls/Input
-Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom right), when tapped, player will perform the respective actions. 
+Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom right), when tapped, player will perform the respective actions. //how it moves
 
 #### Classes/SKS
 * Classes
@@ -53,7 +54,8 @@ Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom righ
   * Player??
   * friend
   * enemy 
-* SKS
+// plus all scenes that have corresponding classes
+* SKS // scene files
   * Player
   * One for every species
 
@@ -64,11 +66,13 @@ Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom righ
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-A MVP would include these features:
+
+A MVP would include these features: 
 * You will be able to control the player in an infinite scroller world, receiving score based on real time
-* World will randomly change between day and night in a given amount of time. With this change comes the change between friends and enemies. 
+** World will randomly change between day and night in a given amount of time. With this change comes the change between friends and enemies. 
 * Obstacles interaction will be implemented. 
 * Karma bar will be implemented.
+* enemies
 
 
 #### Week 1
@@ -85,16 +89,20 @@ _finishing a playable build_
 * Implement the scrolling ground
 * Add one type of obstacles and set up the correction interaction.
 * Add one friend and one enemy and set up the correct interaction with player.
-* Add spawning of obstacles.
-* Add spawning of friends and enemies. 
+* Add spawning of obstacles. //
+* Add spawning of friends and enemies. //
 
-#### Week 3
+#### Week 3 //MVP ++ Main menu
 * [goals for the week]
+* Add the switching from day to night(in regular time interval)
+* Add in the random switching
+* Add in the switching BETWEEN day and night 
 
-#### Week 4
+#### Week 4 // friends / enemies + karma. polish. Ship??
 * [goals for the week, should be finishing all core gameplay]
+* 
 
-#### Week 5
+#### Week 5 // polish polish polish
 _starting the polish_
 * [goals for the week]
 
