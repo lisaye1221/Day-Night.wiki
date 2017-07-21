@@ -57,7 +57,7 @@ How you will die: touch an enemy OR be pushed off the screen to the left by an o
   * friend
   * enemy 
   * All scenes that have corresponding classes
-* SKS // scene files
+  * SKS // scene files
   * Player
   * One for every species
 
@@ -98,20 +98,25 @@ _finishing a playable build_
 * Add spawning of obstacles. (120 min)
 * Add spawning of friends and enemies. (120 min)
 * Basic Animation(60 min): *player running
-* TOTAL ESTIMATED TIME = 16 HR (960 min)
+* Add in a game over scene or a restart button when player dies (60 min)
+* TOTAL ESTIMATED TIME = 17 HR (1020 min)
 
 #### Week 3 //MVP ++ Main menu
 * [goals for the week]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Add the switching from day to night in regular time intervals. [12hr(720 min)]
+   * Background change
 * Add in the random switching: timer [5hr(300 min)]
-* Add in the switching BETWEEN day and night [7hr(420 min)]
-* Add in Main Menu: Play Button, High Score Button ()
-* TOTAL ESTIMATED TIME: 24 HR (1440 min)
+* Add in the switching BETWEEN day and night (450 min)
+  * From day to night and from night to day
+* High Score Screen (120 min)
+* Add in Main Menu: Play Button, High Score Button (30 min)
+* TOTAL ESTIMATED TIME: 27 HR (1620 min) 
 
 #### Week 4 // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
-* 
+* Implement the change between friends and enemies [780min]
+* Polish, debug, check over stuff [remaining time]
 
 #### Week 5 // polish polish polish
 _starting the polish_
