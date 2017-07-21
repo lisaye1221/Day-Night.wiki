@@ -50,8 +50,13 @@ Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom righ
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+  * Player??
+  * friend
+  * enemy 
 * SKS
-  * [list SKS files you will need to create]
+  * Player
+  * One for every species
+
 
 [Back to top ^](#)
 
@@ -59,6 +64,12 @@ Two buttons on the bottom of the screen: shoot(bottom left) and jump(bottom righ
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+A MVP would include these features:
+* You will be able to control the player in an infinite scroller world, receiving score based on real time
+* World will randomly change between day and night in a given amount of time. With this change comes the change between friends and enemies. 
+* Obstacles interaction will be implemented. 
+* Karma bar will be implemented.
+
 
 #### Week 1
 _planing your game_
@@ -66,7 +77,16 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* [goals for the week, should be finishing a playable game][Basically make the game without the switching]
+* Set up initial game screen: add player sprite, background
+* Set up the physics
+* Add player mechanics: jump button and shoot button
+* Add score(1 second = 1 point)
+* Implement the scrolling ground
+* Add one type of obstacles and set up the correction interaction.
+* Add one friend and one enemy and set up the correct interaction with player.
+* Add spawning of obstacles.
+* Add spawning of friends and enemies. 
 
 #### Week 3
 * [goals for the week]
@@ -83,46 +103,3 @@ _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
-
-### Technical
-
-#### Scenes
-* [list the different scenes/screens used in the game]
-
-#### Controls/Input
-[describe the control scheme used in the game]
-
-#### Classes/SKS
-* Classes
-  * [list classes needed and some basic information about required implementation]
-* SKS
-  * [list SKS files you will need to create]
-
-[Back to top ^](#)
-
----
-
-### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-
-#### Week 1
-_planing your game_
-* [goals for the week]
-
-#### Week 2
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core gameplay]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
