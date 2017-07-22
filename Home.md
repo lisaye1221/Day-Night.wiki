@@ -115,7 +115,8 @@ _finishing a playable build_
 
 #### Week 4 // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
-* Implement the change between friends and enemies [780min]
+* Implement the change between friends and enemies (780min)
+* Option Screen (300 min)
 * Polish, debug, check over stuff [remaining time]
 
 #### Week 5 // polish polish polish
