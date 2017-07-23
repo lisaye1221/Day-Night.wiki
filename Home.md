@@ -42,8 +42,8 @@ How it will become more difficult over time: as the game proceeds, the density o
 * High Score Screen: contains your high scores. 
 * Game Over Scene
 * Option(pause) Screen: a start over button, music/sound effect on and off selection, return to main menu button. 
-* (After MPV) Main Menu: background, start button, view high score, (collection). 
-* (After after MPV) A collection screen where information about all of the npcs and obstacles (and items) are stored. 
+* (After MVP) Main Menu: background, start button, view high score, (collection). 
+* (After after MVP) A collection screen where information about all of the npcs and obstacles (and items) are stored. 
 
 
 #### Controls/Input
