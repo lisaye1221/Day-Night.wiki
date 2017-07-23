@@ -23,7 +23,7 @@ Welcome to the Day-Night wiki!
 ### Game Design
 
 #### Objective
-You are an egg trapped in a mysterious world in which day and night switches randomly, and with this switch your friends become your enemies and vice versa. The goal of my game is to survive as long as you can while dodging the obstacles and enemies and making friends. 
+You are an egg trapped in a mysterious world in which day and night switches randomly, and with this switch your friends become your enemies and vice versa. The goal of this game is to survive as long as you can while dodging the obstacles and enemies and making friends. 
 
 #### Gameplay Mechanics
 The core loop is: (play <-> high score). It is an infinite scroller, single player game. 
