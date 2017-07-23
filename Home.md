@@ -82,15 +82,18 @@ _planing your game_
 * [goals for the week]
 * game design document
 
-#### Week 2
+#### Week 2[7/24-7/28]
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game][Basically make the game without the switching]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Set up initial game screen: add player sprite, background, ground (40 min)
 * Set up the physics (40 min)
 * Add score(1 second = 1 point) (30 min)
-* Add player mechanics: *running across *jump button *shoot button(180 min)
-* Implement the scrolling ground(60 min)
+* Add player mechanics(180 min): 
+  *jump button (60min)
+  *shoot button (120 min)
+* Implement the scrolling ground(90 min)
+* Add the running to the player(90 min)
 * Add one friend and one enemy and set up the correct interaction with player. (180 min)
    * Make npc walk across the screen towards the left automatically (40 min)
    * Set up reaction when contacted and when shot (140 min)
@@ -99,9 +102,9 @@ _finishing a playable build_
 * Add spawning of friends and enemies. (120 min)
 * Basic Animation(60 min): *player running
 * Add in a game over scene or a restart button when player dies (60 min)
-* TOTAL ESTIMATED TIME = 17 HR (1020 min)
+* TOTAL ESTIMATED TIME = 19 HR (1140 min)
 
-#### Week 3 //MVP ++ Main menu
+#### Week 3[7/31-8/4] //MVP ++ Main menu
 * [goals for the week]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Add the switching from day to night in regular time intervals. [12hr(720 min)]
@@ -109,21 +112,27 @@ _finishing a playable build_
 * Add in the random switching: timer [5hr(300 min)]
 * Add in the switching BETWEEN day and night (450 min)
   * From day to night and from night to day
-* High Score Screen (120 min)
+* High Score Screen (180 min)
 * Add in Main Menu: Play Button, High Score Button (30 min)
-* TOTAL ESTIMATED TIME: 27 HR (1620 min) 
+* TOTAL ESTIMATED TIME: 28 HR (1680 min) 
 
-#### Week 4 // [friends / enemies + karma. polish. Ship??]
+#### Week 4[8/7-8/11] // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
-* Implement the change between friends and enemies (780min)
+* [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
+* Implement the change between friends and enemies [13HR(780min)]
+* Add in the rest of the npcs and obstacles[12HR(720min)]
 * Option Screen (300 min)
-* Polish, debug, check over stuff [remaining time]
 
-#### Week 5 // polish polish polish
+
+#### Week 5[8/14-8/18] // polish polish polish
 _starting the polish_
-* [goals for the week]
+* [goals for the week] 
+* Polish, debug, check over stuff [no idea how long this is going to take]
+* ship
+* [EXTRA FEATURE TIME]
+* items
 
-#### Week 6
+#### Week 6[8/21-8/25]
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
