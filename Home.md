@@ -82,7 +82,7 @@ _planing your game_
 * [goals for the week]
 * game design document
 
-#### Week 2[7/24-7/28]
+#### Week 2 [7/24-7/28]
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game][Basically make the game without the switching]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
@@ -104,7 +104,7 @@ _finishing a playable build_
 * Add in a game over scene or a restart button when player dies (60 min)
 * TOTAL ESTIMATED TIME = 19 HR (1140 min)
 
-#### Week 3[7/31-8/4] //MVP ++ Main menu
+#### Week 3 [7/31-8/4] //MVP ++ Main menu
 * [goals for the week]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Add the switching from day to night in regular time intervals. [12hr(720 min)]
@@ -116,7 +116,7 @@ _finishing a playable build_
 * Add in Main Menu: Play Button, High Score Button (30 min)
 * TOTAL ESTIMATED TIME: 28 HR (1680 min) 
 
-#### Week 4[8/7-8/11] // [friends / enemies + karma. polish. Ship??]
+#### Week 4 [8/7-8/11] // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Implement the change between friends and enemies [13HR(780min)]
@@ -124,7 +124,7 @@ _finishing a playable build_
 * Option Screen (300 min)
 
 
-#### Week 5[8/14-8/18] // polish polish polish
+#### Week 5 [8/14-8/18] // polish polish polish
 _starting the polish_
 * [goals for the week] 
 * Polish, debug, check over stuff [no idea how long this is going to take]
@@ -132,7 +132,7 @@ _starting the polish_
 * [EXTRA FEATURE TIME]
 * items
 
-#### Week 6[8/21-8/25]
+#### Week 6 [8/21-8/25]
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
