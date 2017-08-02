@@ -86,12 +86,12 @@ _planing your game_
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game][Basically make the game without the switching]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
-* Set up initial game screen: add player sprite, background, ground (40 min)
-* Set up the physics (40 min)
-* Add score(1 second = 1 point) (30 min)
-* Add player mechanics(180 min): 
+~~* Set up initial game screen: add player sprite, background, ground (40 min)~~
+~~* Set up the physics (40 min)~~
+~~* Add score(1 second = 1 point) (30 min)~~
+~~* Add player mechanics(180 min): 
   *jump button (60min)
-  *shoot button (120 min)
+  *shoot button (120 min)~~
 * Implement the scrolling ground(90 min)
 * Add the running to the player(90 min)
 * Add one friend and one enemy and set up the correct interaction with player. (360 min)
