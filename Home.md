@@ -86,23 +86,23 @@ _planing your game_
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game][Basically make the game without the switching]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
-~~* Set up initial game screen: add player sprite, background, ground (40 min)~~
-~~* Set up the physics (40 min)~~
-~~* Add score(1 second = 1 point) (30 min)~~
-~~* Add player mechanics(180 min): 
+* ~~Set up initial game screen: add player sprite, background, ground (40 min)~~
+* ~~Set up the physics (40 min)~~
+* ~~Add score(1 second = 1 point) (30 min)~~
+* ~~Add player mechanics(180 min): 
   *jump button (60min)
   *shoot button (120 min)~~
-* Implement the scrolling ground(90 min)
-* Add the running to the player(90 min)
-* Add one friend and one enemy and set up the correct interaction with player. (360 min)
+* ~~Implement the scrolling ground(90 min)~~
+* ~~Add the running to the player(90 min)~~
+* ~~Add one friend and one enemy and set up the correct interaction with player. (360 min)~~
    * Make npc walk across the screen towards the left automatically (40 min)
    * Set up reaction when contacted and when shot (140 min)
    * karma bar 
-* Add one type of obstacles and set up the correction interaction. (130 min)
-* Add spawning of obstacles. (120 min)
-* Add spawning of friends and enemies. (120 min)
-* Basic Animation(60 min): *player running
-* Add in a game over scene or a restart button when player dies (60 min)
+* ~~Add one type of obstacles and set up the correction interaction. (130 min)~~
+* ~~Add spawning of obstacles. (120 min)~~
+* ~~Add spawning of friends and enemies. (120 min)~~
+* ~~Basic Animation(60 min): *player running~~
+* ~~Add in a game over scene or a restart button when player dies (60 min)~~
 * TOTAL ESTIMATED TIME = 22 HR 
 
 #### Week 3 [7/31-8/4] //MVP ++ Main menu
