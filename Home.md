@@ -108,11 +108,11 @@ _finishing a playable build_
 #### Week 3 [7/31-8/4] //MVP ++ Main menu
 * [goals for the week]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
-* Add the switching from day to night in regular time intervals. [12hr(720 min)]
-   * Background change
-* Add in the random switching: timer [5hr(300 min)]
-* Add in the switching BETWEEN day and night (450 min)
-  * From day to night and from night to day
+* ~~Add the switching from day to night in regular time intervals. [12hr(720 min)]~~
+   * ~~Background change~~
+* ~~Add in the random switching: timer [5hr(300 min)]~~
+* ~~Add in the switching BETWEEN day and night (450 min)~~
+  * ~~From day to night and from night to day~~
 * High Score Screen (180 min)
 * Add in Main Menu: Play Button, High Score Button (30 min)
 * TOTAL ESTIMATED TIME: 28 HR (1680 min) 
