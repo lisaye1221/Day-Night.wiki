@@ -108,18 +108,20 @@ _finishing a playable build_
 #### Week 3 [7/31-8/4] //MVP ++ Main menu
 * [goals for the week]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
-* ~~Add the switching from day to night in regular time intervals. [12hr(720 min)]~~
+* ~~Add in the assets~~[3hr(180min)]
+* ~~Add the switching from day to night in regular time intervals. [8hr(480 min)]~~
    * ~~Background change~~
+   * ~~Ground change~~
 * ~~Add in the random switching: timer [5hr(300 min)]~~
 * ~~Add in the switching BETWEEN day and night (450 min)~~
-  * ~~From day to night and from night to day~~
+* Implement incremental addition of npcs(60min)
 * TOTAL ESTIMATED TIME: 28 HR (1680 min) 
 
 #### Week 4 [8/7-8/11] // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Implement the change between friends and enemies [13HR(780min)]
-* Add in the rest of the npcs and obstacles[9HR(540min)]
+* Add in the rest of the npcs and obstacles and control the spawning[9HR(540min)]
 * Add in Main Menu: Play Button, High Score Button (30 min)
 * High Score Screen (180 min)
 * Option Screen (300 min)
