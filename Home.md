@@ -114,7 +114,7 @@ _finishing a playable build_
    * ~~Ground change~~
 * ~~Add in the random switching: timer [5hr(300 min)]~~
 * ~~Add in the switching BETWEEN day and night (450 min)~~
-* Implement incremental addition of npcs(60min)
+* ~~Implement incremental addition of npcs(60min)~~
 * TOTAL ESTIMATED TIME: 28 HR (1680 min) 
 
 #### Week 4 [8/7-8/11] // [friends / enemies + karma. polish. Ship??]
