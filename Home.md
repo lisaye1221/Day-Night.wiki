@@ -113,15 +113,15 @@ _finishing a playable build_
 * ~~Add in the random switching: timer [5hr(300 min)]~~
 * ~~Add in the switching BETWEEN day and night (450 min)~~
   * ~~From day to night and from night to day~~
-* High Score Screen (180 min)
-* Add in Main Menu: Play Button, High Score Button (30 min)
 * TOTAL ESTIMATED TIME: 28 HR (1680 min) 
 
 #### Week 4 [8/7-8/11] // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
 * Implement the change between friends and enemies [13HR(780min)]
-* Add in the rest of the npcs and obstacles[12HR(720min)]
+* Add in the rest of the npcs and obstacles[9HR(540min)]
+* Add in Main Menu: Play Button, High Score Button (30 min)
+* High Score Screen (180 min)
 * Option Screen (300 min)
 
 
