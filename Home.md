@@ -120,7 +120,9 @@ _finishing a playable build_
 #### Week 4 [8/7-8/11] // [friends / enemies + karma. polish. Ship??]
 * [goals for the week, should be finishing all core gameplay]
 * [TOTAL AVAILABLE TIME] = 30 hours(1800 min)
-* Implement the change between friends and enemies [13HR(780min)]
+* ~~Implement the change between friends and enemies [13HR(780min)]~~
+* Add in the karma bar art
+* Add in character animations
 * Add in the rest of the npcs and obstacles and control the spawning[9HR(540min)]
 * Add in Main Menu: Play Button, High Score Button (30 min)
 * High Score Screen (180 min)
