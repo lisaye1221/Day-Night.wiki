@@ -124,9 +124,8 @@ _finishing a playable build_
 * ~~Add in the karma bar art~~
 * ~~Add in character animations~~
 * ~~Add in the rest of the npcs and obstacles and control the spawning[9HR(540min)]~~
-* Add in Main Menu: Play Button, High Score Button (30 min)
-* High Score Screen (180 min)
-* Option Screen (300 min)
+* ~~Add in Main Menu: Play Button, High Score Button (30 min)~~
+
 
 
 #### Week 5 [8/14-8/18] // polish polish polish
@@ -134,13 +133,16 @@ _starting the polish_
 * [goals for the week] 
 * Polish, debug, check over stuff [no idea how long this is going to take]
 * ship
+* ~~Game Over Screen (180 min)~~
+* ~~Pause Screen (300 min)~~
 * [EXTRA FEATURE TIME]
-* items
+
 
 #### Week 6 [8/21-8/25]
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 * polish
+* items
 
 
 [Back to top ^](#)
